@@ -17,8 +17,8 @@ GitHub Pagesで公開する静的サイトとして構成しています。
 - `/apps/matching-shortcut-key-mac/privacy/` — プライバシーポリシー
 - `/apps/matching-git/` — 「Git マッチング」サポート
 - `/apps/matching-git/privacy/` — プライバシーポリシー
-- `/apps/countdown-widget/` — 「ノコリ - カウントダウン ウィジェット」サポート
-- `/apps/countdown-widget/privacy/` — プライバシーポリシー
+- `/apps/countdown-widget/` — 「ノコリ - カウントダウン ウィジェット」サポート（英語版は `/apps/countdown-widget/en/`）
+- `/apps/countdown-widget/privacy/` — プライバシーポリシー（英語版は `/apps/countdown-widget/en/privacy/`）
 - `/apps/otokogi-trip-log/` — 「漢気旅ログ」サポート
 - `/apps/otokogi-trip-log/privacy/` — プライバシーポリシー
 - `/apps/daruma-countdown/` — 「Daruma Countdown」サポート
