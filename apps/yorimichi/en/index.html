@@ -26,11 +26,15 @@
     <h3>Add items</h3>
     <p>Open a list and type an item. While you type, items you completed earlier in the same list appear above the keyboard as suggestions. An item can have a quantity, a note, a photo, and a due date. Tap the circle to check it off when you buy it.</p>
 
+    <h3>Repeating items (version 1.2 and later)</h3>
+    <p>In an item's details, use "Repeat" to choose days, weeks, months or years and an interval. After you check the item off, it becomes unchecked again that long after the day you checked it. If it has a due date, the due date moves to the day it returns. Items return when you open the app, or when the app runs because you are near a store, so the widget may take a while to show them. Repeating items stay even when you clear completed items.</p>
+
     <h3>Nearby notifications</h3>
     <p>When you get near a store on a list, you receive a notification titled "Want to stop by?" with "List name: Store name" as its text. These rules keep notifications from being noisy.</p>
     <ul>
       <li>Only lists that still have unchecked items notify you.</li>
       <li>The same store won't notify you again for 30 minutes. Also, once a store has notified you, it won't notify you again until you move about 100 m beyond its area (if the app can't confirm that you left, this limit ends after 24 hours).</li>
+      <li>(Version 1.2 and later) After you stay in one place for 30 minutes or more, you are not notified until you move at least 300 m away. This keeps small movements, for example at work, from triggering notifications. It is always on and has no setting.</li>
       <li>The number of notifications per list in a short time is limited.</li>
       <li>While you are on a train or in a car, notifications are held. If you get off and start walking while still near the store, you are notified; if you leave the area while still riding, you are not. This is always on and has no setting.</li>
       <li>You can turn notifications on or off per list with "Notify for This List".</li>
@@ -41,14 +45,14 @@
     <h3>Quiet hours</h3>
     <p>Many stores are closed late at night, so each list has "Quiet Hours" (default 22:00–7:00). You can change the times or turn them off in the "List Info" screen. Due-date reminders are still delivered during quiet hours.</p>
 
-    <h3>No notifications around home</h3>
-    <p>In Settings → "Around Home", register your home location and a radius (m / km). Stores inside that area are excluded from notifications. Your home location is stored only on this iPhone.</p>
+    <h3>Places without notifications (home, work, etc.)</h3>
+    <p>In Settings → "Places without notifications", register a place and a radius (m / km). Stores inside that area are excluded from notifications. You can add your current location or search by address or building name, and register more than one place. These places are stored only on this iPhone. Your earlier "Around Home" setting is carried over as "Home" when you update to version 1.2 (earlier versions can register only your home).</p>
 
     <h3>Pause notifications</h3>
     <p>Use the bell at the top right of the Home screen to pause notifications (1 hour, 3 hours, 8 hours, or until the end of today) or turn them off. While paused, the bell shows the time remaining, and you can resume at any time.</p>
 
     <h3>Items with due dates</h3>
-    <p>If you give an item a due date, you are notified at 9:00 AM on that day, wherever you are. Items due on the same day are combined into one notification. It is not sent if app notifications are off, if the notification time falls during a pause, or if "Notify for This List" is off for that list. The "Scheduled" tile on the Home screen lists items that have dates. The number on the app icon is the count of unchecked items due today or overdue.</p>
+    <p>If you give an item a due date, you are notified at 9:00 AM on that day, wherever you are. In version 1.2 and later you can change the time under "Due date reminder" in Settings. Items due on the same day are combined into one notification. It is not sent if app notifications are off, if the notification time falls during a pause, or if "Notify for This List" is off for that list. The "Scheduled" tile on the Home screen lists items that have dates. The number on the app icon is the count of unchecked items due today or overdue.</p>
 
     <h3>Widgets</h3>
     <ul>
@@ -72,7 +76,8 @@
       <li>iPhone Settings → Yorimichi → Notifications is allowed.</li>
       <li>Yorimichi notifications are not paused or off (the bell at the top right of the Home screen).</li>
       <li>The list still has unchecked items.</li>
-      <li>You are not inside the list's quiet hours or the "Around Home" area.</li>
+      <li>You are not inside the list's quiet hours or a place without notifications.</li>
+      <li>(Version 1.2 and later) You are not still near a place where you stayed for 30 minutes or more (you are notified again once you are 300 m or more away).</li>
       <li>You haven't already been notified for the same store within 30 minutes, and you haven't stayed near the store since its last notification.</li>
       <li>You are not on a train or in a car.</li>
       <li>Low Power Mode or Airplane Mode can delay or prevent location detection.</li>
@@ -88,7 +93,7 @@
     <p>The app has a one-time in-app purchase. The free version limits how many lists can send notifications; purchasing removes that limit. See the purchase screen in the app for details and the current price. If you've already purchased it, use "Restore Purchase" on that screen after reinstalling or on another device.</p>
 
     <h3>Where is my data stored? Can I use it on other devices?</h3>
-    <p>Your data is stored on your device. If "Sync with iCloud" is on (it is on by default), it is synced between your devices through iCloud (CloudKit) under your own Apple Account. No account registration is required, and no data is sent to the developer's servers. If iCloud is unavailable, data is kept only on this iPhone. Per-list notification settings (on or off, distance, quiet hours and so on) are synced with the list. Your home location and the app-wide notification switch and pause are not synced; they stay on this iPhone. Changes to "Sync with iCloud" take effect after you reopen the app.</p>
+    <p>Your data is stored on your device. If "Sync with iCloud" is on (it is on by default), it is synced between your devices through iCloud (CloudKit) under your own Apple Account. No account registration is required, and no data is sent to the developer's servers. If iCloud is unavailable, data is kept only on this iPhone. Per-list notification settings (on or off, distance, quiet hours and so on) are synced with the list. Places without notifications and the app-wide notification switch and pause are not synced; they stay on this iPhone. Changes to "Sync with iCloud" take effect after you reopen the app.</p>
 
     <h3>How is my location used? Does it drain the battery?</h3>
     <p>Location is used to detect when you are near a store. The app does not use GPS continuously; it relies on iOS region monitoring and significant-location-change detection to keep battery impact low. Store searches use Apple Maps search (MapKit).</p>
@@ -116,9 +121,9 @@
 
     <h2>Contact</h2>
     <p>For bug reports, feedback, or privacy questions, please use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSf3_wKOBoWrV59WtWBZT0kJecy7OKFGqa4CIWZah11GOuXWzg/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">contact form</a>.</p>
-    <p>Technical issues that are safe to make public can also be reported on <a href="https://github.com/tailored4uapp-hue/app-support/issues/new" target="_blank" rel="noopener noreferrer">GitHub Issues</a>. Please do not include personal information such as your shopping lists or home location.</p>
+    <p>Technical issues that are safe to make public can also be reported on <a href="https://github.com/tailored4uapp-hue/app-support/issues/new" target="_blank" rel="noopener noreferrer">GitHub Issues</a>. Please do not include personal information such as your shopping lists or your home or work location.</p>
 
-    <footer>Last updated: November 29, 2026</footer>
+    <footer>Last updated: December 15, 2026</footer>
   </main>
 </body>
 </html>
