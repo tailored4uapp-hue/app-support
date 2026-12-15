@@ -32,3 +32,5 @@ GitHub Pagesで公開する静的サイトとして構成しています。
 - `/apps/atmos-house/` — 「Atmos House」サポート
 - `/apps/atmos-house/privacy/` — プライバシーポリシー
 - `/apps/atmos-house/terms/` — 利用規約
+- `/apps/home-position-master/` — 「ホームポジション マスター」サポート
+- `/apps/home-position-master/privacy/` — プライバシーポリシー
