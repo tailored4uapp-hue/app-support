@@ -7,8 +7,8 @@ GitHub Pagesで公開する静的サイトとして構成しています。
 ## Pages
 
 - `/` — アプリ一覧
-- `/apps/budget-tracker/` — 「振りカエル家計簿」サポート
-- `/apps/budget-tracker/privacy/` — プライバシーポリシー
+- `/apps/budget-tracker/` — 「振りカエル家計簿」サポート（英語版は `/apps/budget-tracker/en/`）
+- `/apps/budget-tracker/privacy/` — プライバシーポリシー（英語版は `/apps/budget-tracker/en/privacy/`）
 - `/apps/gaika-pocket/` — 「外貨ポケット」サポート
 - `/apps/gaika-pocket/privacy/` — プライバシーポリシー
 - `/apps/function-matching/` — 「関数マッチング」サポート
